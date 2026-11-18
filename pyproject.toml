@@ -1,0 +1,17 @@
+[project]
+name = "cnpj-pipeline"
+version = "0.1.0"
+description = "Data pipeline for Brazil's open CNPJ company data: ingestion, transformation, and analytics"
+readme = "README.md"
+authors = [
+    { name = "Cairo Oliveira", email = "270778450+cairooliveira@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+cnpj-pipeline = "cnpj_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
