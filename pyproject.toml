@@ -7,7 +7,9 @@ authors = [
     { name = "Cairo Oliveira", email = "270778450+cairooliveira@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "requests>=2.34.2",
+]
 
 [project.scripts]
 cnpj-pipeline = "cnpj_pipeline:main"
